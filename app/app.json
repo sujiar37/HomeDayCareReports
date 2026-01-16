@@ -1,0 +1,8 @@
+{
+  "android": {
+    "package": "com.anonymous.daycaremobile"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.daycaremobile"
+  }
+}
